@@ -1,12 +1,12 @@
 module github.com/ethpandaops/rpc-snooper
 
-go 1.26.11
+go 1.26.10
 
 require (
 	github.com/andybalholm/brotli v1.2.0
 	github.com/creasty/defaults v1.8.0
 	github.com/ethpandaops/ethcore v0.0.0-20260112064422-e7fe02956738
-	github.com/ethpandaops/xatu/v2 v2.0.4-0.20261207024930-131f73e29e7e
+	github.com/ethpandaops/xatu/v2 v2.1.0
 	github.com/fatih/color v1.18.0
 	github.com/golang-jwt/jwt/v5 v5.3.1
 	github.com/google/uuid v1.6.0
