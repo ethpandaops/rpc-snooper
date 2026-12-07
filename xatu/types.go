@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strings"
 
-	xatu "github.com/ethpandaops/xatu/pkg/proto/xatu"
+	xatu "github.com/ethpandaops/xatu/v2/pkg/proto/xatu"
 )
 
 // ExecutionMetadata holds cached execution client information.

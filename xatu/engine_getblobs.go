@@ -6,7 +6,7 @@ import (
 	"sync"
 	"time"
 
-	xatuProto "github.com/ethpandaops/xatu/pkg/proto/xatu"
+	xatuProto "github.com/ethpandaops/xatu/v2/pkg/proto/xatu"
 	"github.com/google/uuid"
 	"github.com/sirupsen/logrus"
 	"google.golang.org/protobuf/types/known/timestamppb"

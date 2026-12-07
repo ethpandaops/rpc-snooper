@@ -8,12 +8,12 @@ import (
 
 	"github.com/creasty/defaults"
 	"github.com/ethpandaops/rpc-snooper/utils"
-	"github.com/ethpandaops/xatu/pkg/output"
-	"github.com/ethpandaops/xatu/pkg/output/http"
-	"github.com/ethpandaops/xatu/pkg/output/stdout"
-	xatuOutput "github.com/ethpandaops/xatu/pkg/output/xatu"
-	"github.com/ethpandaops/xatu/pkg/processor"
-	xatu "github.com/ethpandaops/xatu/pkg/proto/xatu"
+	"github.com/ethpandaops/xatu/v2/pkg/output"
+	"github.com/ethpandaops/xatu/v2/pkg/output/http"
+	"github.com/ethpandaops/xatu/v2/pkg/output/stdout"
+	xatuOutput "github.com/ethpandaops/xatu/v2/pkg/output/xatu"
+	"github.com/ethpandaops/xatu/v2/pkg/processor"
+	xatu "github.com/ethpandaops/xatu/v2/pkg/proto/xatu"
 	"github.com/sirupsen/logrus"
 )
 
